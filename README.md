@@ -225,7 +225,7 @@ Apple:
 
 AWS:
 
-* [s2n-tls PQC implementation](https://github.com/aws/s2n-tls/tree/main/pq-crypto) ⭐ 4,795 | 🐛 320 | 🌐 C | 📅 2026-12-01
+* [s2n-tls PQC implementation](https://github.com/aws/s2n-tls/tree/main/pq-crypto) ⭐ 4,795 | 🐛 320 | 🌐 C | 📅 2026-12-02
 * [AWS KMS post-quantum TLS](https://aws.amazon.com/blogs/security/post-quantum-tls-now-supported-in-aws-kms/)
 * [AWS PQC Initiative](https://aws.amazon.com/security/post-quantum-cryptography/)
 * [AWS post-quantum cryptography migration plan](https://aws.amazon.com/blogs/security/aws-post-quantum-cryptography-migration-plan/)
@@ -273,7 +273,7 @@ Meta:
 
 Microsoft:
 
-* [LWEKE Reference implementations](https://github.com/Microsoft/PQCrypto-LWEKE) ⭐ 172 | 🐛 2 | 🌐 C | 📅 2026-09-15
+* [LWEKE Reference implementations](https://github.com/Microsoft/PQCrypto-LWEKE) ⭐ 173 | 🐛 2 | 🌐 C | 📅 2026-09-15
 * [Azure Quantum Cryptography](https://azure.microsoft.com/en-us/products/quantum/)
 * [Microsoft PQC program](https://www.microsoft.com/en-us/research/project/post-quantum-cryptography/)
 * [Post-Quantum TLS](https://www.microsoft.com/en-us/research/project/post-quantum-tls/)
@@ -306,9 +306,9 @@ Tencent:
 
 Does not include TLS implementations listed later:
 
-* [Botan](https://github.com/randombit/botan) ⭐ 3,357 | 🐛 201 | 🌐 C++ | 📅 2026-12-01 - C++
-* [CIRCL (Cloudflare Interoperable, Reusable Cryptographic Library)](https://github.com/cloudflare/circl) ⭐ 1,755 | 🐛 76 | 🌐 Go | 📅 2026-11-20 - Go
-* [AWS-LC](https://github.com/aws/aws-lc/blob/main/crypto/fipsmodule/PQREADME.md) ⭐ 873 | 🐛 124 | 🌐 Assembly | 📅 2026-11-30 - Rust bindings in [aws-lc-rs](https://github.com/aws/aws-lc-rs) ⭐ 679 | 🐛 62 | 🌐 Rust | 📅 2026-11-30
+* [Botan](https://github.com/randombit/botan) ⭐ 3,357 | 🐛 201 | 🌐 C++ | 📅 2026-12-02 - C++
+* [CIRCL (Cloudflare Interoperable, Reusable Cryptographic Library)](https://github.com/cloudflare/circl) ⭐ 1,756 | 🐛 77 | 🌐 Go | 📅 2026-11-20 - Go
+* [AWS-LC](https://github.com/aws/aws-lc/blob/main/crypto/fipsmodule/PQREADME.md) ⭐ 874 | 🐛 129 | 🌐 Assembly | 📅 2026-12-02 - Rust bindings in [aws-lc-rs](https://github.com/aws/aws-lc-rs) ⭐ 680 | 🐛 57 | 🌐 Rust | 📅 2026-12-02
 * [Bouncy Castle](https://www.bouncycastle.org/) - Java/C#
 * [Google Tink](https://github.com/tink-crypto) - Multi-language (C++, Go, Java, Obj-C, Python)
 
@@ -316,9 +316,9 @@ Does not include TLS implementations listed later:
 
 C:
 
-* [liboqs](https://github.com/open-quantum-safe/liboqs) ⭐ 3,145 | 🐛 157 | 🌐 C | 📅 2026-11-30 - From [Open Quantum Safe](https://openquantumsafe.org/)
+* [liboqs](https://github.com/open-quantum-safe/liboqs) ⭐ 3,145 | 🐛 158 | 🌐 C | 📅 2026-12-02 - From [Open Quantum Safe](https://openquantumsafe.org/)
 * [mupq/pqm4](https://github.com/mupq/pqm4) ⭐ 468 | 🐛 18 | 🌐 C | 📅 2026-11-09 - PQC library for the ARM Cortex-M4
-* [algorand/falcon](https://github.com/algorand/falcon) ⭐ 51 | 🐛 5 | 🌐 C | 📅 2026-09-30 - Deterministic FALCON implementation
+* [algorand/falcon](https://github.com/algorand/falcon) ⭐ 51 | 🐛 7 | 🌐 C | 📅 2026-09-30 - Deterministic FALCON implementation
 * [PQ Code Package](https://github.com/pq-code-package) - A Linux Foundation [PQCA](https://pqca.org/) project building high-assurance implementations of standards-track algorithms
 
 Go:
@@ -335,9 +335,9 @@ JavaScript:
 
 Rust:
 
-* [orion-rs/orion](https://github.com/orion-rs/orion) ⭐ 725 | 🐛 9 | 🌐 Rust | 📅 2026-11-30 - ML-KEM, ML-DSA
-* [RustCrypto/signatures](https://github.com/RustCrypto/signatures) ⭐ 676 | 🐛 41 | 🌐 Rust | 📅 2026-11-29 - ML-DSA, SLH-DSA, LMS
-* [RustCrypto/KEMs](https://github.com/RustCrypto/KEMs) ⭐ 128 | 🐛 35 | 🌐 Rust | 📅 2026-11-25 - ML-KEM, FrodoKem
+* [orion-rs/orion](https://github.com/orion-rs/orion) ⭐ 725 | 🐛 10 | 🌐 Rust | 📅 2026-12-02 - ML-KEM, ML-DSA
+* [RustCrypto/signatures](https://github.com/RustCrypto/signatures) ⭐ 677 | 🐛 40 | 🌐 Rust | 📅 2026-11-29 - ML-DSA, SLH-DSA, LMS
+* [RustCrypto/KEMs](https://github.com/RustCrypto/KEMs) ⭐ 130 | 🐛 36 | 🌐 Rust | 📅 2026-12-02 - ML-KEM, FrodoKem
 * [libcrux](https://crates.io/crates/libcrux) - Formally verified code
 
 Zig:
@@ -347,9 +347,9 @@ Zig:
 
 ### TLS implementations with PQC support
 
-* [Go crypto/tls](https://github.com/golang/go/tree/master/src/crypto/tls) ⭐ 140,005 | 🐛 9,981 | 🌐 Go | 📅 2026-12-01
-* [aws/s2n-tls](https://github.com/aws/s2n-tls/) ⭐ 4,795 | 🐛 320 | 🌐 C | 📅 2026-12-01
-* [wolfSSL](https://github.com/wolfSSL/wolfssl) ⭐ 3,000 | 🐛 205 | 🌐 C | 📅 2026-12-01
+* [Go crypto/tls](https://github.com/golang/go/tree/master/src/crypto/tls) ⭐ 140,070 | 🐛 9,934 | 🌐 Go | 📅 2026-12-02
+* [aws/s2n-tls](https://github.com/aws/s2n-tls/) ⭐ 4,795 | 🐛 320 | 🌐 C | 📅 2026-12-02
+* [wolfSSL](https://github.com/wolfSSL/wolfssl) ⭐ 3,002 | 🐛 203 | 🌐 C | 📅 2026-12-02
 * [BoringSSL](https://boringssl.googlesource.com/boringssl)
 * [OpenSSL](https://www.openssl.org/)
 
@@ -363,14 +363,14 @@ Official documentation, plan, proposals, and specifications:
 
 Algorand:
 
-* [Deterministic Falcon Signatures](https://github.com/algorandfoundation/specs/blob/master/_archive/dev/cryptographic-specs/falcon-deterministic.pdf) ⭐ 73 | 🐛 21 | 🌐 TeX | 📅 2026-11-02
+* [Deterministic Falcon Signatures](https://github.com/algorandfoundation/specs/blob/master/_archive/dev/cryptographic-specs/falcon-deterministic.pdf) ⭐ 73 | 🐛 21 | 🌐 TeX | 📅 2026-12-02
 * [Algorand Post-Quantum Roadmap](https://algorand.co/blog/algorand-post-quantum-cryptography-roadmap)
 * [Technical Brief: Quantum-resistant transactions on Algorand with Falcon signatures](https://algorand.co/blog/technical-brief-quantum-resistant-transactions-on-algorand-with-falcon-signatures)
 * [Algorand Post-Quantum Ledger: Securing the ledger, one account type at a time](https://algorand.co/blog/algorand-post-quantum-ledger)
 
 Bitcoin:
 
-* [BIP-?: SHRINCS: A Compact Hash-Based Signature Scheme](https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md) ⭐ 25 | 🐛 26 | 🌐 Python | 📅 2026-11-30
+* [BIP-?: SHRINCS: A Compact Hash-Based Signature Scheme](https://github.com/SHRINCS/shrincs-bip/blob/main/SHRINCS.md) ⭐ 25 | 🐛 26 | 🌐 Python | 📅 2026-12-02
 * [BIP-360: Pay-to-Merkle-Root (P2MR)](https://bip360.org/)
 * [BIP-361: Post Quantum Migration and Legacy Signature Sunset](https://www.bip361.org/)
 * [Lattice-based Signature Schemes for Bitcoin](https://eprint.iacr.org/2026/1628)
@@ -429,8 +429,8 @@ Zcash:
 
 ## Other resources
 
-* [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software) ⭐ 2,440 | 🐛 25 | 📅 2026-09-24
-* [Awesome PQC Resources](https://github.com/bro256/Awesome-PQC-Resources) ⭐ 53 | 🐛 1 | 📅 2026-11-24
+* [awesome-quantum-software](https://github.com/qosf/awesome-quantum-software) ⭐ 2,440 | 🐛 27 | 📅 2026-09-24
+* [Awesome PQC Resources](https://github.com/bro256/Awesome-PQC-Resources) ⭐ 53 | 🐛 2 | 📅 2026-11-24
 * [PQ Readiness Index](https://github.com/xuxu298/PQReadinessIndex) ⭐ 3 | 🐛 0 | 📅 2026-10-02 - Active TLS 1.3 probes of a fixed 350-host list, sector aggregates and open methodology
 * [\[PQ\]probe](https://pqprobe.com/app)
 * [PQC Crypto Registry](https://registry.projecteleven.com/) - By Project Eleven
@@ -441,4 +441,4 @@ Zcash:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
